@@ -1,0 +1,67 @@
+# Docker忽略文件
+# 排除不需要复制到镜像中的文件
+
+# 依赖目录
+node_modules
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 运行时文件
+dist
+build
+coverage
+.reports
+.data
+.logs
+
+# 环境文件
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# 日志文件
+*.log
+logs
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# 编辑器文件
+.vscode
+.idea
+*.swp
+*.swo
+
+# 测试文件
+__tests__
+__mocks__
+
+# 文档文件（保留docs/，但排除生成的文件）
+docs/_build
+docs/_site
+
+# Git文件
+.git
+.gitignore
+.gitattributes
+
+# 临时文件
+tmp
+temp
+
+# 配置文件（保留config/，但排除用户配置）
+config/user.yaml
+config/local.yaml
+
+# 构建产物
+*.zip
+*.tar.gz
+release/
+
+# 其他
+.cache
+.nyc_output

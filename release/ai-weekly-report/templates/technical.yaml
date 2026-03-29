@@ -1,0 +1,66 @@
+# 技术行业周报模板
+name: 技术行业模板
+description: 适用于程序员、工程师、技术专家的工作周报模板
+version: 1.0.0
+author: AI周报生成器
+
+# 模板章节
+sections:
+  - 技术开发进展
+  - 代码质量情况
+  - 系统稳定性
+  - 技术难点突破
+  - 下周技术计划
+  - 技术风险评估
+  - 技术学习分享
+
+# 行业关键词
+keywords:
+  - 代码提交
+  - Bug修复
+  - 性能优化
+  - 技术方案
+  - 系统架构
+  - 代码审查
+  - 单元测试
+  - 持续集成
+  - 技术文档
+  - 技术选型
+
+# 输出格式
+format: markdown
+
+# 模板变量
+variables:
+  userName: 工程师
+  technology: 技术栈
+  project: 项目名称
+  role: 技术角色
+
+# 章节说明
+section_descriptions:
+  技术开发进展: 总结本周技术开发任务完成情况
+  代码质量情况: 分析代码质量、测试覆盖率和审查情况
+  系统稳定性: 说明系统运行稳定性和性能指标
+  技术难点突破: 记录遇到的技术难点和解决方案
+  下周技术计划: 制定下周技术开发计划和学习目标
+  技术风险评估: 识别技术风险和应对措施
+  技术学习分享: 分享本周技术学习和收获
+
+# 示例数据
+examples:
+  completedWorks:
+    - title: 用户模块开发
+      completion: 完成用户注册、登录功能开发
+      results: 代码提交15次，单元测试覆盖率90%
+      value: 实现核心用户功能，为后续开发奠定基础
+    - title: 性能优化
+      completion: 完成数据库查询优化
+      results: 查询响应时间从1s降低到100ms
+      value: 提升系统性能，改善用户体验
+
+metadata:
+  category: 技术
+  difficulty: 高级
+  estimated_time: 35分钟
+  last_updated: 2026-03-29

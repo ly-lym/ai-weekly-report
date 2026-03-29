@@ -1,0 +1,66 @@
+# 销售行业周报模板
+name: 销售行业模板
+description: 适用于销售岗位、业务拓展的工作周报模板
+version: 1.0.0
+author: AI周报生成器
+
+# 模板章节
+sections:
+  - 本周业绩完成情况
+  - 客户拜访与跟进
+  - 市场动态分析
+  - 竞品情况
+  - 下周销售目标
+  - 需要的资源支持
+  - 销售技巧总结
+
+# 行业关键词
+keywords:
+  - 销售额
+  - 客户数
+  - 转化率
+  - 客单价
+  - 回款率
+  - 市场占有率
+  - 客户关系
+  - 销售漏斗
+  - 商务谈判
+  - 客户满意度
+
+# 输出格式
+format: markdown
+
+# 模板变量
+variables:
+  userName: 销售代表
+  region: 负责区域
+  product: 销售产品
+  target: 销售目标
+
+# 章节说明
+section_descriptions:
+  本周业绩完成情况: 统计本周销售业绩，对比目标和完成情况
+  客户拜访与跟进: 记录客户拜访情况和跟进进展
+  市场动态分析: 分析市场趋势和客户需求变化
+  竞品情况: 了解竞争对手动态和市场策略
+  下周销售目标: 制定下周销售计划和目标客户
+  需要的资源支持: 列出需要公司提供的资源和支持
+  销售技巧总结: 总结本周销售经验和技巧
+
+# 示例数据
+examples:
+  completedWorks:
+    - title: 大客户签约
+      completion: 成功签约ABC公司年度合同
+      results: 合同金额50万元，回款30%
+      value: 完成季度销售目标的25%
+    - title: 客户拜访
+      completion: 拜访5家潜在客户
+      results: 获得3个明确意向，2个待跟进
+      value: 扩充销售漏斗，为下月业绩奠定基础
+
+metadata:
+  category: 销售
+  difficulty: 初级
+  estimated_time: 25分钟
+  last_updated: 2026-03-29

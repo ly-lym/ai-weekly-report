@@ -1,0 +1,66 @@
+# 互联网行业周报模板
+name: 互联网行业模板
+description: 适用于互联网公司、科技企业的工作周报模板
+version: 1.0.0
+author: AI周报生成器
+
+# 模板章节
+sections:
+  - 本周核心工作成果
+  - 关键数据指标
+  - 技术方案进展
+  - 团队协作情况
+  - 下周重点规划
+  - 风险与挑战
+  - 自我反思与成长
+
+# 行业关键词
+keywords:
+  - OKR
+  - KPI
+  - 迭代
+  - 用户增长
+  - 转化率
+  - 技术债务
+  - 产品需求
+  - 用户体验
+  - 数据分析
+  - 敏捷开发
+
+# 输出格式
+format: markdown
+
+# 模板变量
+variables:
+  userName: 用户姓名
+  department: 部门
+  project: 项目名称
+  weekNumber: 周数
+
+# 章节说明
+section_descriptions:
+  本周核心工作成果: 列出本周完成的主要工作，突出成果和价值
+  关键数据指标: 展示关键业务数据和技术指标
+  技术方案进展: 描述技术方案的设计、开发和实施情况
+  团队协作情况: 说明团队协作、沟通和配合情况
+  下周重点规划: 制定下周的工作计划和目标
+  风险与挑战: 识别工作中遇到的风险和挑战
+  自我反思与成长: 总结个人成长和学习收获
+
+# 示例数据
+examples:
+  completedWorks:
+    - title: 用户登录功能优化
+      completion: 已完成代码开发和测试
+      results: 登录成功率从95%提升到99.5%
+      value: 提升用户体验，减少用户流失
+    - title: 数据库性能优化
+      completion: 完成索引优化和查询重构
+      results: 查询响应时间从2s降低到200ms
+      value: 提升系统性能，支持更大并发
+
+metadata:
+  category: 互联网
+  difficulty: 中级
+  estimated_time: 30分钟
+  last_updated: 2026-03-29

@@ -1,0 +1,66 @@
+# 教育行业周报模板
+name: 教育行业模板
+description: 适用于教师、教育机构工作人员的工作周报模板
+version: 1.0.0
+author: AI周报生成器
+
+# 模板章节
+sections:
+  - 教学工作完成情况
+  - 学生学习进展
+  - 教研活动参与
+  - 家长沟通反馈
+  - 下周教学计划
+  - 教学资源需求
+  - 教学反思与改进
+
+# 行业关键词
+keywords:
+  - 教学质量
+  - 学生满意度
+  - 课程完成率
+  - 教研成果
+  - 教学改进
+  - 课堂互动
+  - 学习效果
+  - 教育技术
+  - 个性化教学
+  - 教育评估
+
+# 输出格式
+format: markdown
+
+# 模板变量
+variables:
+  userName: 教师姓名
+  subject: 教学科目
+  grade: 年级班级
+  institution: 教育机构
+
+# 章节说明
+section_descriptions:
+  教学工作完成情况: 总结本周教学任务完成情况
+  学生学习进展: 分析学生学习情况和进步程度
+  教研活动参与: 记录参与的教研活动和收获
+  家长沟通反馈: 汇总家长沟通情况和反馈意见
+  下周教学计划: 制定下周教学计划和课程安排
+  教学资源需求: 列出需要的教学资源和支持
+  教学反思与改进: 反思教学过程中的问题和改进方向
+
+# 示例数据
+examples:
+  completedWorks:
+    - title: 数学课程教学
+      completion: 完成本周5节数学课教学
+      results: 学生平均测试成绩85分，优秀率60%
+      value: 达成教学目标，学生掌握良好
+    - title: 家长会组织
+      completion: 成功组织班级家长会
+      results: 家长出席率95%，满意度调查4.5/5
+      value: 加强家校沟通，获得家长支持
+
+metadata:
+  category: 教育
+  difficulty: 初级
+  estimated_time: 20分钟
+  last_updated: 2026-03-29

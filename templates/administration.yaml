@@ -1,0 +1,66 @@
+# 行政行业周报模板
+name: 行政行业模板
+description: 适用于行政、人事、后勤等岗位的工作周报模板
+version: 1.0.0
+author: AI周报生成器
+
+# 模板章节
+sections:
+  - 行政事务处理
+  - 会议组织协调
+  - 文件资料管理
+  - 后勤保障工作
+  - 下周行政计划
+  - 流程优化建议
+  - 行政效率分析
+
+# 行业关键词
+keywords:
+  - 流程效率
+  - 成本控制
+  - 满意度
+  - 合规性
+  - 资源协调
+  - 办公环境
+  - 行政服务
+  - 文档管理
+  - 会议管理
+  - 后勤支持
+
+# 输出格式
+format: markdown
+
+# 模板变量
+variables:
+  userName: 行政人员
+  department: 行政部门
+  company: 公司名称
+  position: 职位
+
+# 章节说明
+section_descriptions:
+  行政事务处理: 总结本周处理的行政事务和工作
+  会议组织协调: 记录会议组织、协调和服务情况
+  文件资料管理: 说明文件资料的整理、归档和管理
+  后勤保障工作: 汇总后勤保障和支持工作
+  下周行政计划: 制定下周行政工作计划和安排
+  流程优化建议: 提出行政流程优化和改进建议
+  行政效率分析: 分析行政工作效率和提升空间
+
+# 示例数据
+examples:
+  completedWorks:
+    - title: 办公用品采购
+      completion: 完成季度办公用品采购
+      results: 采购金额2万元，比预算节省10%
+      value: 保障办公需求，控制采购成本
+    - title: 公司年会筹备
+      completion: 完成年会场地预订和流程设计
+      results: 确定场地、餐饮、活动方案
+      value: 为年会顺利举办奠定基础
+
+metadata:
+  category: 行政
+  difficulty: 初级
+  estimated_time: 15分钟
+  last_updated: 2026-03-29

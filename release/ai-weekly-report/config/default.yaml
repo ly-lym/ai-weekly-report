@@ -1,0 +1,42 @@
+# AI周报生成器默认配置
+
+app:
+  name: "AI周报助手"
+  version: "1.0.0"
+  port: 3000
+  environment: "development"
+  debug: true
+
+templates:
+  default: "internet"
+  available:
+    - internet
+    - sales
+    - education
+    - administration
+    - technical
+  custom_path: "./custom_templates"
+
+output:
+  format: "markdown"  # markdown, html, docx, pdf
+  save_path: "./reports"
+  auto_save: true
+  filename_pattern: "weekly_report_{date}_{name}.{ext}"
+
+ai:
+  provider: "openai"
+  model: "gpt-4"
+  temperature: 0.7
+  max_tokens: 2000
+
+logging:
+  level: "info"
+  file: "./logs/app.log"
+  console: true
+  format: "json"
+
+security:
+  rate_limit:
+    enabled: true
+    window_ms: 900000  # 15分钟
+    max_requests: 100

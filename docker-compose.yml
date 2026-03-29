@@ -1,0 +1,99 @@
+# AI周报生成器 - Docker Compose配置
+# 用于快速部署和开发
+
+version: '3.8'
+
+services:
+  # 主应用服务
+  weekly-report:
+    build: .
+    container_name: ai-weekly-report
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - HOST=0.0.0.0
+      - LOG_LEVEL=info
+    volumes:
+      # 挂载数据卷，持久化数据
+      - weekly-report-templates:/app/templates
+      - weekly-report-reports:/app/reports
+      - weekly-report-data:/app/data
+      - weekly-report-config:/app/config
+      - weekly-report-logs:/app/logs
+      # 开发时挂载源代码（热重载）
+      # - ./src:/app/src
+      # - ./templates:/app/templates
+    healthcheck:
+      test: ["CMD", "node", "-e", "console.log('Healthy')"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    networks:
+      - weekly-report-network
+    # 开发时使用nodemon热重载
+    # command: npx nodemon src/cli/simple-index.js
+
+  # 可选：Web界面服务（未来扩展）
+  # web-ui:
+  #   build: ./web
+  #   container_name: weekly-report-web
+  #   restart: unless-stopped
+  #   ports:
+  #     - "8080:80"
+  #   depends_on:
+  #     - weekly-report
+  #   environment:
+  #     - API_URL=http://weekly-report:3000
+  #   networks:
+  #     - weekly-report-network
+
+  # 可选：数据库服务（未来扩展）
+  # database:
+  #   image: postgres:15-alpine
+  #   container_name: weekly-report-db
+  #   restart: unless-stopped
+  #   environment:
+  #     - POSTGRES_DB=weekly_report
+  #     - POSTGRES_USER=weekly_report
+  #     - POSTGRES_PASSWORD=weekly_report_password
+  #   volumes:
+  #     - weekly-report-db-data:/var/lib/postgresql/data
+  #   networks:
+  #     - weekly-report-network
+
+  # 可选：Redis缓存（未来扩展）
+  # redis:
+  #   image: redis:7-alpine
+  #   container_name: weekly-report-redis
+  #   restart: unless-stopped
+  #   command: redis-server --appendonly yes
+  #   volumes:
+  #     - weekly-report-redis-data:/data
+  #   networks:
+  #     - weekly-report-network
+
+# 数据卷定义
+volumes:
+  weekly-report-templates:
+    driver: local
+  weekly-report-reports:
+    driver: local
+  weekly-report-data:
+    driver: local
+  weekly-report-config:
+    driver: local
+  weekly-report-logs:
+    driver: local
+  # weekly-report-db-data:
+  #   driver: local
+  # weekly-report-redis-data:
+  #   driver: local
+
+# 网络定义
+networks:
+  weekly-report-network:
+    driver: bridge

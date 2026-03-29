@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI 周报生成器 Web UI</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="backdrop backdrop-a"></div>
+  <div class="backdrop backdrop-b"></div>
+  <main class="shell">
+    <section class="intro">
+      <p class="kicker">AI WEEKLY REPORT</p>
+      <h1>把 CLI 变成能直接交付的周报工作台</h1>
+      <p class="lede">
+        在左侧填入本周信息，右侧实时得到适合汇报的网页预览，同时导出 Markdown 和 HTML 文件。
+      </p>
+      <div class="status-row">
+        <span class="status-pill" id="health-pill">正在检查服务状态</span>
+        <a class="ghost-link" href="/api/templates" target="_blank" rel="noreferrer">查看模板接口</a>
+      </div>
+    </section>
+
+    <section class="workspace">
+      <form id="report-form" class="panel form-panel">
+        <div class="panel-head">
+          <h2>输入信息</h2>
+          <button type="submit" class="primary-btn">生成预览</button>
+        </div>
+
+        <div class="grid two">
+          <label>
+            <span>姓名</span>
+            <input type="text" name="userName" value="测试用户" required>
+          </label>
+          <label>
+            <span>模板</span>
+            <select name="template" id="template-select"></select>
+          </label>
+        </div>
+
+        <div class="grid two">
+          <label>
+            <span>部门</span>
+            <input type="text" name="department" value="产品技术部">
+          </label>
+          <label>
+            <span>岗位</span>
+            <input type="text" name="role" value="项目负责人">
+          </label>
+        </div>
+
+        <label>
+          <span>周期</span>
+          <input type="text" name="weekRange" value="2026-03-23 至 2026-03-29">
+        </label>
+
+        <label>
+          <span>摘要</span>
+          <textarea name="summary" rows="3">本周围绕交付节奏、问题收敛和下周排期做了集中推进，整体状态可控。</textarea>
+        </label>
+
+        <label>
+          <span>本周完成事项</span>
+          <textarea name="completedWorks" rows="6">完成本期周报工具可执行版本梳理
+补齐本地 Web UI 入口并接入生成流程
+验证输出文件可落盘并可直接浏览器打开</textarea>
+        </label>
+
+        <label>
+          <span>问题与处理</span>
+          <textarea name="problems" rows="4">发现原有完整 CLI 入口文件截断，改为独立 Web 服务接管
+发现部分历史中文内容存在编码问题，新增链路统一使用 UTF-8 输出</textarea>
+        </label>
+
+        <label>
+          <span>下周计划</span>
+          <textarea name="nextWeekPlans" rows="4">继续完善 Web UI 字段配置与模板管理
+补充导出 PDF 或复制到剪贴板能力
+补做自动化测试与启动文档</textarea>
+        </label>
+
+        <label>
+          <span>需要支持</span>
+          <textarea name="supportNeeds" rows="3">确认最终周报字段规范
+确认是否需要对接 AI 优化或账号体系</textarea>
+        </label>
+      </form>
+
+      <section class="panel preview-panel">
+        <div class="panel-head">
+          <h2>输出预览</h2>
+          <div class="actions">
+            <button type="button" id="copy-markdown" class="secondary-btn">复制 Markdown</button>
+            <a id="open-html" class="secondary-link disabled" href="#" target="_blank" rel="noreferrer">打开导出 HTML</a>
+          </div>
+        </div>
+
+        <div id="message" class="message">等待生成</div>
+        <iframe id="preview-frame" title="周报预览"></iframe>
+
+        <div class="markdown-wrap">
+          <div class="markdown-head">
+            <h3>Markdown</h3>
+            <a id="download-md" class="ghost-link disabled" href="#" target="_blank" rel="noreferrer">打开导出 Markdown</a>
+          </div>
+          <pre id="markdown-output"></pre>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
